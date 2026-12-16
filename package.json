@@ -51,7 +51,7 @@
 		"eslint-plugin-jsx-a11y": "^6.8.0",
 		"eslint-plugin-prettier": "^5.5.7",
 		"mdast-util-to-string": "^4.0.0",
-		"pagefind": "^1.5.2",
+		"pagefind": "^1.6.0",
 		"postcss": "^8.5.32",
 		"postcss-html": "^2.0.0",
 		"postcss-import": "^17.0.1",
