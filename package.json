@@ -15,7 +15,7 @@
 		"@astrojs/partytown": "^2.1.9",
 		"@astrojs/prefetch": "^0.4.1",
 		"@astrojs/react": "^7.1.2",
-		"@astrojs/rss": "^4.0.19",
+		"@astrojs/rss": "^4.0.20",
 		"@astrojs/sitemap": "3.7.4",
 		"@astrojs/tailwind": "^6.0.2",
 		"@iconify-json/mdi": "^1.2.3",
